@@ -44,7 +44,7 @@
         if(service==='telemedicina'){
           const offer=document.getElementById('oferta-telemedicina');
           if(offer){offer.hidden=false;offer.scrollIntoView({behavior:'smooth',block:'start'});}
-          feedback.textContent='Cadastro enviado. Confira os planos e os valores abaixo.';
+          feedback.textContent='Cadastro enviado. Confira o valor e as condições da assinatura abaixo.';
         }else if(service==='psicoterapia'){
           if(destinationWindow) destinationWindow.close();
           const offer=document.getElementById('oferta-psicoterapia');
